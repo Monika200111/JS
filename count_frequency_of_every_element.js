@@ -19,14 +19,14 @@ for(let i =0; i<num.length; i++){
 
 console.log([...ans])
 
-another way to solve this problem using get set and and operator
+another way to solve this problem using get set and bitwise OR operator
 
 let num = [1,2,2,3,1,1]
 
 let ans = new Map();
 
 for (let n of num) {
-  ans.set(n, (ans.get(n) || 0) + 1);
+  ans.set(n, (ans.get(n) | 0) + 1);
 }
 
 console.log([...ans]); 
